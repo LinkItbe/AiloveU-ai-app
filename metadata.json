@@ -1,0 +1,5 @@
+{
+  "name": "AiloveU",
+  "description": "AI-powered couple compatibility analyzer using face recognition, numerology, and music tastes.",
+  "requestFramePermissions": ["camera"]
+}
